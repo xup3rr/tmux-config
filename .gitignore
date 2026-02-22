@@ -1,0 +1,15 @@
+# TPM plugins (installed at runtime)
+plugins/
+
+# macOS
+.DS_Store
+
+# Backup files
+*.backup.*
+*.bak
+*~
+
+# Editor swap files
+*.swp
+*.swo
+.*.swp
